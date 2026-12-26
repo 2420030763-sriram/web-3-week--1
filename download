@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+web2/msg.db
+web-3.zip
+.env
+artifacts/
+cache/

@@ -1,0 +1,6 @@
+﻿=== Web 1.0 Output (http://localhost:8000) ===
+Status: 200 OK
+
+<h1>Notice Board</h1>
+<p>Welcome. Only the site owner can edit this page.</p>
+

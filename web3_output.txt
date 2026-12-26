@@ -1,0 +1,26 @@
+=== Web 3.0 Experiment: MessageBoard Smart Contract ===
+Network: Hardhat local EVM (simulates Remix VM)
+Account 1: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Account 2: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+
+[Deploy] Contract deployed at: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+[Deploy] Transaction hash:     0xc9119394bcede379d65ad48ab5b67de12abfa7c94b745422bdd93311073ec0fa
+
+[Post #0] Account 1 posted: "Hello Web3"
+          Tx hash:  0x469994d17d8d6c510a2e40face8253ab9ab3158325e700c767487d3af235f030
+          Gas used: 89467
+[Read #0] 0:address: sender 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+          1:string:  text Hello Web3
+
+[Post #1] Account 2 posted: "Second message from Account 2"
+          Tx hash:  0xea535f9b2c1749b9d06530002b05cab719d1e4407850c10e588609d29b3f957b
+          Gas used: 72595
+[Read #1] 0:address: sender 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+          1:string:  text Second message from Account 2
+
+[Verify] Different senders: true
+[Verify] Message #0 sender matches Account 1: true
+[Verify] Message #1 sender matches Account 2: true
+[Verify] Account 1 balance after tx: 9999.998938630195890895 ETH
+[Verify] Account 2 balance after tx: 9999.999878639692414575 ETH
+[Verify] Has edit/delete function: false

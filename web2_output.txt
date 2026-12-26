@@ -1,0 +1,11 @@
+﻿=== Web 2.0 Output (http://localhost:5000) ===
+POST #1 Status: 200
+POST #2 Status: 200
+Body after POST #2:
+<form method='post'><input name='text'><button>Post</button></form><ul><li>Hello Web2</li><li>SQLite keeps messages after restart</li></ul>
+
+--- After server stop & restart ---
+GET Status: 200
+Body after restart:
+<form method='post'><input name='text'><button>Post</button></form><ul><li>Hello Web2</li><li>SQLite keeps messages after restart</li></ul>
+
