@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Post Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        input {
+            width: 250px;
+            padding: 5px;
+        }
+        button {
+            padding: 5px 12px;
+            cursor: pointer;
+        }
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Simple Post Application</h2>
+
+    <input type="text" id="msg" placeholder="Enter message">
+    <button onclick="post()">Post</button>
+
+    <ul id="result"></ul>
+
+    <script>
+        function post() {
+            let message = document.getElementById("msg").value.trim();
+
+            if (message !== "") {
+                let data = JSON.parse(localStorage.getItem("messages")) || [];
+
+                data.push(message);
+                localStorage.setItem("messages", JSON.stringify(data));
+
+                document.getElementById("msg").value = "";
+                show();
+            }
+        }
+
+        function show() {
+            let data = JSON.parse(localStorage.getItem("messages")) || [];
+            let result = document.getElementById("result");
+
+            result.innerHTML = "";
+
+            data.forEach(function(item) {
+                let li = document.createElement("li");
+                li.textContent = item;
+                result.appendChild(li);
+            });
+        }
+
+        show();
+    </script>
+
+</body>
+</html>
